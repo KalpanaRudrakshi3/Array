@@ -7,7 +7,7 @@ public class Day34 {
 
 	public static void main(String[] args) {
 		List<Integer>numbers= new ArrayList<>();
-		System.err.println(numbers.size());
+		System.out.println(numbers.size());
 		numbers.add(1);
 		numbers.add(2);
 		numbers.add(3);

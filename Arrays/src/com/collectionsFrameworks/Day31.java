@@ -22,8 +22,8 @@ System.out.println(c1);
 		Collection<Integer> c3= new ArrayList<>();
 		c3.addAll(c1);
 		c3.addAll(c2);
-		//System.out.println(c3.removeAll(c1));
-	//c3.clear();
+		System.out.println(c3.removeAll(c1));
+	c3.clear();
 		System.out.println(c3);
 		
 	}

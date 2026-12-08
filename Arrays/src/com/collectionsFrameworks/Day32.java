@@ -21,23 +21,23 @@ public class Day32 {
         vegetables.add("tomato");
         vegetables.add("potato");
         System.out.println( vegetables.size());
-//        
-//       Object[] fruitsArray=fruits.toArray();
-//       for(Object obj:fruitsArray) {
-//    	   System.out.println(obj);
-//       }
+        
+       Object[] fruitsArray=fruits.toArray();
+       for(Object obj:fruitsArray) {
+    	   System.out.println(obj);
+       }
        
        
        
        String[] arr=   vegetables.toArray(new String[0]);
        for(String s:arr) {
-    	   System.out.println(s);
+    	   System.out.println();
        }
 
-//        System.out.println(vegetables);
-//
-//        System.out.println(fruits.retainAll(vegetables));
-//
-//        System.out.println(fruits);
+        System.out.println(vegetables);
+
+        System.out.println(fruits.retainAll(vegetables));
+
+        System.out.println(fruits);
     }
 }
