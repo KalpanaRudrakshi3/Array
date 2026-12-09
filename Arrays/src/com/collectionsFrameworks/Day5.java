@@ -30,7 +30,7 @@ public class Day5 {
                  }
              }
 
-             System.out.println(c.get(i) + " = " + count);
+             System.out.println(c .get(i) + " = " + count);
          }
      }
 
