@@ -1,29 +1,25 @@
 package com.oops;
 
-class Address{
-	String city;
-	
-	public Address(String city) {
-		this.city=city;
-	}
-}
 
 
-
-public class Student implements Cloneable{
+  public class Student {
 	int sid;
 	String sname;
-	Address address;
+	int age;
 	
-	public Student(int sid, String sname, Address address) {
-		this.sid=sid;
-		this.sname=sname;
-		this.address=address;
+	
+	@Override
+	public String toString() {
+		return "Student [sid=" + sid + ", sname=" + sname + ", age=" + age + "]";
 	}
 
-	@Override
-	protected Object clone() throws CloneNotSupportedException {
-		return super.clone();
+
+	public Student(int sid, String sname, int age) {
+		this.sid=sid;
+		this.sname=sname;
+		this.age=age;
 	}
+
+	
 	
 }
