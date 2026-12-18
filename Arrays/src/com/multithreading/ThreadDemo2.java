@@ -1,4 +1,5 @@
 package com.multithreading;
+//Implementing Runnable interface.
 
 class MyThread1  implements Runnable{
 	public void run() {

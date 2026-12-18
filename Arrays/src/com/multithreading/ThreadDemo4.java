@@ -10,9 +10,6 @@ class MyThread4 extends Thread {
 
 }
 
-
-
-
 public class ThreadDemo4 {
 
 	public static void main(String[] args) {
